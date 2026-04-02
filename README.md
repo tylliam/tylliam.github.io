@@ -1,5 +1,3 @@
-# tylliam.github.io
-Anniversaire Papa Cha
 <!DOCTYPE html>
 <html lang="fr">
 <head>
